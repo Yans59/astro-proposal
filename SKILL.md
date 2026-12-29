@@ -1,5 +1,6 @@
 ---
 name: astro-proposal
+license: MIT
 description: "Plan, write, or review telescope observing proposals and requests for observing time. Check current calls, deadlines, bandpasses, and instrument capabilities. Turn recent science questions into a shortlist of 2–3 targets, assess archival coverage and feasibility, justify the time request, and prepare an outline before drafting to the observatory’s requirements. Also use for individual stages such as target selection or technical review."
 ---
 
