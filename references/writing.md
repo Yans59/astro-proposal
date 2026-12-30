@@ -11,12 +11,12 @@ Save a reviewable outline in the working directory before drafting. If the user 
 | Official section or field | Limit, format, and source | Claim to establish | Evidence, numbers, and references | Purpose of each figure or table | Open questions |
 |---|---|---|---|---|---|
 
-Fit the following material into the sections the observatory requests.
+Fit the following material into the sections the observatory requests. For a target the user has already chosen, justify its scientific value directly without introducing a new candidate comparison.
 
 | Topic | Questions the outline should answer |
 |---|---|
 | Scientific significance and prior work | Which explanations remain viable? How would distinguishing them change our understanding? Why have existing observations left this unresolved? |
-| Target selection and novelty | Why are this target and control particularly informative? Where do previous observations fall short in resolution, depth, bandpass, or cadence? |
+| Target justification and novelty | What makes the chosen target informative for this test? What role does any control play? Where do previous observations fall short in resolution, depth, bandpass, or cadence? |
 | Observing strategy | What does each pointing or exposure measure? Why are the proposed facility, mode, and data products necessary? |
 | Technical justification and time request | How do the expected signal and smallest meaningful difference set the required noise level, setup, net exposure, overheads, and total request? What would be lost with one fewer visit, one fewer pointing, or a shorter exposure? |
 | Analysis and outcomes | How will the data products yield the primary measurement? How will the analysis test competing models and account for selection effects and systematic errors? What can be concluded from a detection, an upper limit, or an ambiguous result? |

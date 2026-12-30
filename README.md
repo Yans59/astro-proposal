@@ -1,6 +1,6 @@
 # astro-proposal
 
-An [Agent Skill](https://agentskills.io/specification) for astronomers preparing telescope time proposals. It helps you choose a target, check what an observation can measure, justify the requested time, and write a proposal that follows the current call.
+An [Agent Skill](https://agentskills.io/specification) for astronomers preparing telescope time proposals. If you already have a target, the skill goes straight to feasibility analysis. If you need help choosing one, it can find and compare candidates. Both paths lead to a time estimate and a proposal tailored to the current call.
 
 For example, a bright line in each of two clouds may still leave their line ratios indistinguishable. The skill asks whether the **difference between the clouds** can be measured precisely enough to answer the science question.
 
@@ -48,6 +48,10 @@ Install the folder as `astro-proposal` in the location your client scans for ski
 
 In a command-based client, put the invocation before one of these requests. In chat, ask the assistant to use the **astro-proposal** skill.
 
+**Assess a target you have already chosen**
+
+> My target is galaxy G1 in the attached catalog. Can I measure a difference in line ratios between its two regions within six hours including overheads? Use the supplied spectra to estimate the precision and identify what limits the measurement.
+
 **Select a target**
 
 > Compare two or three nearby galaxies for a millimeter line-ratio experiment. Each alternative has an eight-hour cap including overheads. Check the current NOEMA call, archival coverage, and the precision of the ratio difference. Stop after recommending a target.
@@ -65,8 +69,8 @@ In a command-based client, put the invocation before one of these requests. In c
 | Stage | What you get |
 | --- | --- |
 | Check the call | Deadlines in the official and local time zones, eligible modes, bandpasses, resolution, sensitivity assumptions, and submission rules |
-| Shortlist targets | Two or three viable alternatives when available, with the science question and selection criteria |
-| Assess feasibility | A quantitative comparison, a recommended target, fallback conditions, and a time budget including overheads |
+| Select targets only if needed | Skip this stage for a specified target or sample. Compare supplied options when asked, or shortlist two or three candidates if you need to find a target. |
+| Assess feasibility | Expected precision, time including overheads, and limiting factors for the requested target or sample. If selecting a target, also give a ranking and recommendation. |
 | Outline | A separate outline that maps evidence, figures, and page limits to the required sections |
 | Draft and review | An editable proposal, consistency checks across the text and observing tables, and unresolved issues |
 

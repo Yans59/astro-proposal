@@ -1,4 +1,4 @@
-# Compare observing plans and select a target
+# Assess the feasibility of an observation
 
 ## Define the scientific test
 
@@ -6,14 +6,14 @@ Frame the research goal as a question a reviewer can evaluate. For interacting g
 
 Identify the strongest alternative explanation, the essential control, the predicted difference, the precision needed to resolve it, and the outcomes that would remain ambiguous. Justify each threshold with physics, statistics, or published evidence.
 
-## Apply the same checks to each candidate
+## Check each requested target or candidate
 
 1. **Verify the target.** Cross-check aliases and coordinates against catalogs and original papers. Record the coordinate frame and epoch, systemic velocity and convention, distance, angular scale, source size, flux or brightness, line width, and uncertainties. Distinguish the optical counterpart, radio centroid, background source, science region, and pointing center. For multiple targets, check membership, duplicates, and whether the controls are independent.
 2. **Check for prior and planned observations.** Search the literature, public archives, surveys, and available lists of approved programs by name, cone search, and sky footprint. Record the search area and date, program IDs, science pointings, footprints, frequency, resolution, depth, and data availability. A galaxy nucleus, reference field, OFF position, or mosaic center alone cannot establish target coverage. Distinguish a failed query from a completed search with no matches.
 3. **Test existing data first.** Inspect FITS headers, WCS, units, masks, and valid coverage at the target. Extract spectra at science and control positions, measure noise in signal-free regions, and match the spatial and spectral resolution of data and models before comparing them. Determine usable exposure and depth independently of logged scan durations. If only a published figure is available, estimate the uncertainty of reading positions from it and use it only for preliminary region selection or illustration. Identify the specific measurement that new observations would add.
 4. **Verify the setup.** Overlay targets and controls on the actual field, slit, mosaic, or multibeam footprint. Check edge response, the number of independent resolution elements, visibility windows, and observing season. For each critical line, verify coverage of the entire observed-frame line window. Reconcile optical and radio velocity conventions, reference frames, and air and vacuum wavelengths. Assess foregrounds, interference, airglow, sky lines, detector gaps, and unavailable modes.
-5. **Predict the precision of the science measurement.** Compare candidates at the same total time or solve for the minimum allocation needed to reach the same precision. Establish whether the cap applies separately to each alternative or to all targets combined. Save the version, inputs, outputs, and date of the official exposure time calculator (ETC), time and sensitivity estimator (TSE), or equivalent. Label direct calculations, scaled predictions, analytic estimates, and scheduling checks separately. If official results are unavailable, document the inputs, assumptions, and limitations so the calculation can be reproduced.
-6. **Test assumptions that could reverse the ranking.** Give justified nominal and conservative cases for the most influential inputs. Where useful, find the flux, source size, integration time, or background level at which the plan fails. Assess whether changing the allocation would change the inference. Scale signal-to-noise ratio (S/N) with the square root of net integration time only when the noise model supports it. Retain systematic uncertainties and fixed overheads.
+5. **Predict the precision of the science measurement.** Calculate the precision achievable within the time budget or solve for the minimum time needed. For a fixed sample, check the per-target requirements and the combined total, counting shared overheads once. For competing candidates, compare at equal total time or equal precision. Save the version, inputs, outputs, and date of the official exposure time calculator (ETC), time and sensitivity estimator (TSE), or equivalent. Label direct calculations, scaled predictions, analytic estimates, and scheduling checks separately. If official results are unavailable, document the inputs, assumptions, and limitations so the calculation can be reproduced.
+6. **Test assumptions that could change the conclusion.** Give justified nominal and conservative cases for the most influential inputs. Where useful, find the flux, source size, integration time, or background level at which the plan fails. Assess whether changing the allocation would change the inference. Scale signal-to-noise ratio (S/N) with the square root of net integration time only when the noise model supports it. Retain systematic uncertainties and fixed overheads.
 
 ## Checks by observing mode
 
@@ -33,16 +33,22 @@ Identify the strongest alternative explanation, the essential control, the predi
 
 Define coordinates, windows, and test statistics in advance. When selecting peaks across positions, channels, or models, repeat the entire search on blank data or simulations to estimate the false-positive rate. For ambiguous cases, inject sources with different physical origins, sizes, or velocity components and fit them with the same pipeline. Report recovery, misclassification, and inconclusive fractions. Keep expected S/N, detection probability, and component identification rate distinct. For a nondetection, state which parameter ranges could be excluded and which interpretations would remain viable.
 
-Trace each conclusion to a data file, a published table or figure, an official calculation, or a derivation with units. Keep the scripts, parameters, and random seeds needed to reproduce key results. Summarize the comparison below and explain missing measurements.
+Trace each conclusion to a data file, a published table or figure, an official calculation, or a derivation with units. Keep the scripts, parameters, and random seeds needed to reproduce key results. Explain any missing measurements. For a full proposal, refine the pointings, observing table, and key figures. Explain why less time or another available facility would leave the test incomplete.
+
+### When the target is specified
+
+Lead with a feasibility judgment for the requested target, the predicted measurement and its uncertainty, and the limiting constraint. For a fixed sample, report these for each member and assess the program as a whole. If necessary, compare setups on the same target. Explain any shortfall and what could resolve it. Skip the candidate comparison below.
+
+### Only when selecting a target
 
 | Candidate and control | Existing data and new information | Setup and visibility | Net integration / total request | Observable and required precision | Nominal / conservative results | Decision and conditions for switching |
 |---|---|---|---|---|---|---|
 
-Apply hard constraints first. Rank feasible plans by their ability to distinguish hypotheses within budget, their gain over archival data, and the constraints they could still deliver if the expected signal is absent. If one unknown drives the choice, identify the smallest additional check that would settle it. Refine the preferred pointings, observing table, and key figures. Explain why less time or another available facility would leave the test incomplete.
+Apply hard constraints first. Rank feasible plans by their ability to distinguish hypotheses within budget, their gain over archival data, and the constraints they could still deliver if the expected signal is absent. If one unknown drives the choice, identify the smallest additional check that would settle it.
 
 ## Worked examples
 
-The following inputs are hypothetical. They illustrate the decisions to make before choosing a target.
+The following hypothetical examples show how to evaluate a proposed observation.
 
 ### Can two regions be distinguished?
 
@@ -50,7 +56,7 @@ Two resolved regions have predicted line ratios of 0.080 and 0.050, each with an
 
 ### Is the entire line observable?
 
-A line with rest frequency 100 GHz spanning redshifts 0.01–0.03 requires approximately 97.09–99.01 GHz. A setup with usable windows of 96–98 and 98.5–101 GHz misses 0.5 GHz inside that interval. A longer exposure cannot recover the missing channels. Check for a second tuning and include its time cost, or select a different target if continuous coverage is essential.
+A line with rest frequency 100 GHz spanning redshifts 0.01–0.03 requires approximately 97.09–99.01 GHz. A setup with usable windows of 96–98 and 98.5–101 GHz misses 0.5 GHz inside that interval. A longer exposure cannot recover the missing channels. Check whether a second tuning can close the gap and include its time cost. If continuous coverage is essential and the gap remains, this setup cannot meet the requirement.
 
 ### Will the program fit?
 
