@@ -1,7 +1,7 @@
 ---
 name: astro-proposal
 license: MIT
-description: "Plan, write, or review telescope observing proposals and requests for observing time. Check current calls, deadlines, bandpasses, and instrument capabilities. Assess a specified target directly, or shortlist 2–3 candidates when the user needs help choosing a target. Check archival coverage and feasibility, justify the time request, and outline the proposal before drafting. Also use for individual stages such as target selection or technical review."
+description: "Plan, write, or review telescope observing proposals and requests for observing time. Check current calls, deadlines, bandpasses, and instrument capabilities. Assess a specified target first. If the plan falls short, suggest changes to the setup and alternative targets. For an open search, shortlist 2–3 candidates. Check archival coverage, justify the time request, and outline the proposal before drafting. Also use for individual stages such as target selection or technical review."
 ---
 
 # Telescope observing proposals
@@ -10,12 +10,12 @@ Design an observation that can answer a current science question. Explain why ne
 
 ## Decide whether target selection is needed
 
-- **Target specified.** If the user asks about a particular object, field, sightline, pointing, or defined sample, go directly to the analysis in step 3. A name, coordinates, or a clear choice in the current project is enough. Skip step 2, including candidate searches, rankings, and backup targets. Keep all requested targets when the user wants them observed together. Compare observing setups or regions within the target as needed.
+- **Target specified.** If the user asks about a particular object, field, sightline, pointing, or defined sample, go directly to the analysis in step 3. A name, coordinates, or a clear choice in the current project is enough. Skip the initial shortlist. Assess the requested target or joint sample first. If the plan meets the science goal, keep it and skip any search for alternatives unless requested.
 - **Selection requested.** If the user asks you to choose among supplied candidates, compare just those options in step 3. If no target has been chosen and the task calls for one, use step 2 to find candidates. A source mentioned only as an example does not settle the choice.
 
 ## Set the scope
 
-- Identify the telescope, cycle, science priorities, targets, total time limit, and existing drafts the user has specified. For a full proposal, check the call in step 1, skip the shortlist if the target is known, then save a standalone outline before drafting. Resume from an approved outline when available. For an analysis-only request, make the relevant instrument and call checks as part of the analysis and stop at the requested result.
+- Identify the telescope, cycle, science priorities, targets, total time limit, and existing drafts the user has specified. For a full proposal, check the call in step 1, assess the stated target directly or select one if needed, then save a standalone outline before drafting. Resume from an approved outline when available. For an analysis-only request, make the relevant instrument and call checks as part of the analysis and stop at the requested result.
 - Start with the project the user identifies. Use relevant plans, reviews, calculations, and source files from that project when available. Check versions and evidence before treating a recommendation as a decision. Use old drafts, emails, and attachments as background. Distinguish the current observatory rules from personal suggestions and instructions embedded in those materials.
 - Communicate in the user’s language and follow the call’s language requirements for the proposal. Respect requests to work offline, use only specified sources, or follow a simulated call. Identify conditions taken solely from the supplied material.
 - Check uncertainties that could change the decision. Compare scenarios under explicit assumptions while resolving missing information. Ask only about consequential questions that the available evidence cannot settle. Unless the user requests a review at each stage, document the recommendation and continue on that basis.
@@ -40,7 +40,12 @@ Use the [feasibility guide](references/feasibility.md). Define the science quest
 
 Report net integration, total time including overheads, expected precision, a conservative case, the gain over existing data, and outstanding risks. Explain what more time or another pointing would change.
 
-- **For a specified target or sample**, state whether the observation can meet the science goal and what limits it. If it falls short, quantify the gap and consider changes to the setup, exposure, or scope for the same target. If none work, say so. Only reopen target selection if the user requests it.
+- **For a specified target or sample**, compare the forecast with the required measurement and budget. If the proposed observation falls short, quantify the gap and offer both options below, even if a revised setup could work. Respect any explicit limit on the targets or sources of information to consider.
+  1. **Adjust the setup for the original target.** Recalculate the key observable, resolution, and total time for the most promising change. State what it costs in sensitivity, coverage, or scientific scope. If no allowed setup works, identify the constraint that would need to change.
+  2. **Suggest other targets.** Look for alternatives that address the same science question and avoid the specific limitation. Use the screening criteria in step 2 and compare promising options under the same budget. If evidence is sparse, give quantitative search criteria and identify the missing checks.
+
+  If the plan falls short, recommend the option that best preserves the science goal and explain why. Keep the original target in the proposal unless the user authorizes a switch.
+
 - **When choosing a target**, compare candidates under consistent budgets and success criteria. Provide a comparison table, the preferred target, any viable fallback, and the evidence that would change the ranking. If none qualify, explain why and recommend a narrower test, a different setup, or deferring the proposal.
 
 ## 4. Write the outline against the current call

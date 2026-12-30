@@ -11,7 +11,7 @@ Save a reviewable outline in the working directory before drafting. If the user 
 | Official section or field | Limit, format, and source | Claim to establish | Evidence, numbers, and references | Purpose of each figure or table | Open questions |
 |---|---|---|---|---|---|
 
-Fit the following material into the sections the observatory requests. For a target the user has already chosen, justify its scientific value directly without introducing a new candidate comparison.
+Fit the following material into the sections the observatory requests. For a chosen target, justify its scientific value directly. Keep suggested alternatives in the feasibility assessment until the user chooses to change targets or requests a fallback in the proposal. If the original plan remains infeasible, flag the unresolved constraint before drafting. After a switch, update the scientific rationale, target list, figures, and time budget together.
 
 | Topic | Questions the outline should answer |
 |---|---|

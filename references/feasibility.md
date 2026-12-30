@@ -37,9 +37,18 @@ Trace each conclusion to a data file, a published table or figure, an official c
 
 ### When the target is specified
 
-Lead with a feasibility judgment for the requested target, the predicted measurement and its uncertainty, and the limiting constraint. For a fixed sample, report these for each member and assess the program as a whole. If necessary, compare setups on the same target. Explain any shortfall and what could resolve it. Skip the candidate comparison below.
+Lead with the predicted measurement, its uncertainty, and whether it meets the science requirement within the total time limit. For a fixed sample, check each member and the joint program. If the plan works, skip the search for alternatives unless the user requests it. If a missing input could decide feasibility, give its threshold and the check needed to resolve it. Distinguish uncertainty from a demonstrated shortfall.
 
-### Only when selecting a target
+### When the proposed observation falls short
+
+Identify the limiting factor and show how far the plan misses the requirement. Address both questions in the same assessment, within the user’s stated scope.
+
+1. **Can the same target work?** Test changes that address the limitation, such as a different tuning, weighting, pointing, or time allocation. Recompute the science metric and charged time, including overheads. Check that the revised resolution or coverage still supports the test. Flag any option that exceeds the budget or answers a narrower question.
+2. **Would another target work better?** Use the same science test, facility constraints, and time cap to screen a few alternatives. Give 2–3 named options when supported, or fewer if necessary. For each, cite the evidence, show how it avoids the limitation, and identify new risks or unchecked assumptions. For a fixed sample, explain how changing a member would affect the comparison. If no credible substitute is available, give measurable selection criteria instead of inventing a candidate.
+
+Compare the original plan, the best feasible adjustment, and any promising alternatives on the same terms. For example, if spectral coverage is the issue, check the cost of an extra tuning and look for targets whose full line windows fit the usable band. If the science is unique to the original object, describe what an analogue could test and what would be lost. State which option you recommend and what would change that judgment. A recommendation alone does not change the selected target.
+
+### Comparing targets when needed
 
 | Candidate and control | Existing data and new information | Setup and visibility | Net integration / total request | Observable and required precision | Nominal / conservative results | Decision and conditions for switching |
 |---|---|---|---|---|---|---|
@@ -56,7 +65,7 @@ Two resolved regions have predicted line ratios of 0.080 and 0.050, each with an
 
 ### Is the entire line observable?
 
-A line with rest frequency 100 GHz spanning redshifts 0.01–0.03 requires approximately 97.09–99.01 GHz. A setup with usable windows of 96–98 and 98.5–101 GHz misses 0.5 GHz inside that interval. A longer exposure cannot recover the missing channels. Check whether a second tuning can close the gap and include its time cost. If continuous coverage is essential and the gap remains, this setup cannot meet the requirement.
+A line with rest frequency 100 GHz spanning redshifts 0.01–0.03 requires approximately 97.09–99.01 GHz. A setup with usable windows of 96–98 and 98.5–101 GHz misses 0.5 GHz inside that interval. A longer exposure cannot recover the missing channels. Check whether a second tuning can close the gap and include its time cost. If continuous coverage is essential, a candidate requiring the same redshift span at z = 0.021–0.041 would place the full window at approximately 96.06–97.94 GHz. Verify the candidate’s science value, visibility, and sensitivity before recommending a switch.
 
 ### Will the program fit?
 
